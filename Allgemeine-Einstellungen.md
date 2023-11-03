@@ -1,5 +1,5 @@
 # Name der Einrichtung
-Name der den Dosierungsplan erstellenden Praxis. Dieser Name erscheint optional auf dem Dosierungsplan (siehe unten).
+Name der den Dosierungsplan erstellenden Einrichtung. Dieser Name erscheint optional auf dem Dosierungsplan (siehe unten).
 
 # PDF-Erstellung<sup>1)</sup>
 ## PDF erstellen und per GDT übertragen
