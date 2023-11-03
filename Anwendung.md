@@ -1,0 +1,3 @@
+Das DosisGDT-Fenster besteht aus einem Eingabeformular (links) sowie einem Vorschaufenster (rechts).
+Nachdem das Programm durch Anlage eines Untersuchungsauftrags im Praxisverwaltungssystems (PVS) gestartet wurde, sollte bei korrekter Konfiguration links unten der Name, das Geburtsdatum und die ID des/der ausgewählten Patienten/Patientin erscheinen.
+Als Erstes muss in der Box "Medikament" links oben das verwendete Medikament und die verfügbaren Dosierungen angelegt werden (z, B. Prednisolon Tabletten in 50, 10 und 5 mg. Neben den Dosisangaben kann jeweils die Teilbarkeit angegeben werden.
