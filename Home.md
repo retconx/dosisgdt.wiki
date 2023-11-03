@@ -3,4 +3,10 @@
 DosisGDT ist eine eigenständig plattformunabhängig lauffähige Software zur Erstellung eines Dosierungsplans via GDT-Schnittstelle in ein beliebiges Praxisverwaltungssystem.
 <br />**Hinweis: DosisGDT läuft innerhalb seines Programmverzeichnisses, führt also nicht zu Veränderungen im Betriebssystem (kein Installationsprozess nötig). Dennoch wird keine Haftung für technische oder finanzielle Schäden übernommen, die durch möglicherweise unsachgemäße Nutzung entstehen sollten.**
 
+<br />_Screenshot Eingabeformular_ (MacOS):
+<img width="1160" alt="Bildschirmfoto 2023-11-03 um 06 47 09" src="https://github.com/retconx/dosisgdt/assets/97043467/1e84e7b0-655e-438f-a72c-b181c8c5898e">
+<br />_Automatisch erzeugte PDF-Datei_:
+<br />
+![pdf](https://github.com/retconx/gerigdt/assets/97043467/242cda5e-70fa-49f5-b5b6-c134601d0522)
+
 Demnächst verfügbar...
