@@ -7,3 +7,5 @@
 * [Allgemeine Einstellungen](https://github.com/retconx/dosisgdt/wiki/Allgemeine-Einstellungen)
 
 * [GDT-Einstellungen](https://github.com/retconx/dosisgdt/wiki/GDT-Einstellungen)
+
+* [Einstellungen importieren und exportieren](https://github.com/retconx/dosisgdt/wiki/Einstellungen-importieren--und-exportieren)
