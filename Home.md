@@ -6,7 +6,8 @@ DosisGDT ist eine eigenständig plattformunabhängig lauffähige Software zur Er
 <img width="1160" alt="Bildschirmfoto 2023-11-04 um 17 02 16" src="https://github.com/retconx/dosisgdt/assets/97043467/0025d9c6-8b39-46d7-9cd3-4805af88c2dd">
 <br />_Automatisch erzeugte PDF-Datei_:
 <br />
-<img width="894" alt="Bildschirmfoto 2023-11-03 umvv 06 52 22" src="https://github.com/retconx/dosisgdt/assets/97043467/65bcee69-e781-4b85-beb2-cc581c23aab7">
+<img width="745" alt="Bildschirmfoto 2023-11-04 um 17 07 28" src="https://github.com/retconx/dosisgdt/assets/97043467/5c8daea8-7326-4756-9f0a-90a1248690ad">
+
 
 
 
