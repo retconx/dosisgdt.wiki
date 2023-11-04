@@ -11,3 +11,5 @@
 * [Einstellungen importieren und exportieren](https://github.com/retconx/dosisgdt/wiki/Einstellungen-importieren-und-exportieren)
 
 * [Anwendung](https://github.com/retconx/dosisgdt/wiki/Anwendung)
+
+* [Technische Details](https://github.com/retconx/dosisgdt/wiki/Technische-Details)
