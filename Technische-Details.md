@@ -2,9 +2,9 @@
 Zur Übermittlung des Assessments an das Praxisverwaltungssystem verwendet GeriGDT die folgenden spezifischen GDT-Feldkennungen (GDT-Version 2.1):
 * 8402: ALLG01 (gerätespezifisches Kennfeld)
 * 6220: &#x003c;Medikamentenname&#x003e;-Dosierungsplan (Befund)
-* 6226: Anzahl Zeilen des folgenden formatierten Ergebnistextes
-* 6228: 1. Zeile des Dosierungsplans (Formatierter Ergebnistext)
-* 6228: 2. Zeile des Dosierungsplans (Formatierter Ergebnistext)
+* 6226: Anzahl Zeilen des folgenden formatierten Ergebnistextes (Anzahl Folgezeilen)
+* 6228: 1. Zeile des Dosierungsplans (Formatierter Ergebnistabellentext)
+* 6228: 2. Zeile des Dosierungsplans (Formatierter Ergebnistabellentext)
 * 6228…
 
 ## Benutzerspezifische Einstellungen - config.ini
