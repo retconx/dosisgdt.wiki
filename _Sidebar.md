@@ -15,3 +15,5 @@
 * [Technische Details](https://github.com/retconx/dosisgdt/wiki/Technische-Details)
 
 * [Update](https://github.com/retconx/dosisgdt/wiki/Update)
+
+* [Deinstallation](https://github.com/retconx/dosisgdt/wiki/Deinstallation)
