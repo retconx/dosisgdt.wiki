@@ -1,5 +1,5 @@
 # GDT-IDs
-Aus acht Zeichen bestehende ID, die unter den in der Praxis verwendeten GDT-Geräten eindeutig sein sollte. Für DosisGDT ist die ID DOSI_GDT voreingestellt. Die Praxis-EDV-ID muss entsprechend den GDT-Einstellungen des Praxisverwaltungssystems (PVS) eingetragen werden. Besteht im PVS keine Möglichkeit, eine GDT-ID einzutragen, kann das Textfeld "Praxis-EDV" leer gelassen werden. DosisGDT prüft dann beim Empfang der GDT-Datei vom PVS nicht auf Übereinstimmung der ID.
+Aus acht Zeichen bestehende ID, die unter den in der Praxis verwendeten GDT-Geräten eindeutig sein sollte. Für DosisGDT ist die ID DOSISGDT voreingestellt. Die Praxis-EDV-ID muss entsprechend den GDT-Einstellungen des Praxisverwaltungssystems (PVS) eingetragen werden. Besteht im PVS keine Möglichkeit, eine GDT-ID einzutragen, kann das Textfeld "Praxis-EDV" leer gelassen werden. DosisGDT prüft dann beim Empfang der GDT-Datei vom PVS nicht auf Übereinstimmung der ID.
 # Austauschverzeichnisse
 Im- und Exportverzeichnisse für den Austausch der GDT-Dateien
 <br />**Wichtiger Hinweis:** Die Austauschverzeichnisse müssen sich vom Programmverzeichnis unterscheiden und dürfen sich nicht innerhalb des Programmverzeichnisses befinden.
