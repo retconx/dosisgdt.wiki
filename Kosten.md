@@ -1,3 +1,3 @@
 Selbst als Hausarzt tätig, stelle ich eine Basisversion von DosisGDT meinen KollegInnen kostenlos mit der Idee zur Verfügung, dem zunehmend zeitintensiven bürokratischen Aufwand im Praxisalltag zum Wohle unserer PatientInnen etwas zu begegnen.
-<br /><br />Zur Nutzung der vollen Funktionalität (v. a. die Erstellung einer PDF-Datei des Dosierungsplans mit Übertragung in die elektronische Karteikarte) ist ein Lizenzschlüssel nötig.
+<br /><br />Zur Nutzung der vollen Funktionalität (v. a. die Erstellung einer PDF-Datei des Dosierungsplans mit Übertragung in die elektronische Karteikarte) ist ein Lizenzschlüssel nötig. 
 <br /><br />[Dr. med. Fabian Treusch](https://www.arztpraxistreusch.de)
