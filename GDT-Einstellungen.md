@@ -11,4 +11,5 @@ Auswahl aus den drei in der GDT-Definition zur Verfügung stehenden Zeichensatzc
 <br /><br/>**Wichtiger Hinweis:** Damit Änderungen der GDT-Einstellungen zuverlässig wirksam werden, sollte DosisGDT anschließend beendet und neu gestartet werden. Ein entsprechendes Dialogfeld wird gegebenenfalls angezeigt.
 
 # Beispiel
-![Unbenannt](https://github.com/retconx/dosisgdt/assets/97043467/08dc651b-423e-40e1-87b5-515eab300b06)
+![Unbenannt](https://github.com/retconx/dosisgdt/assets/97043467/f39b8e2a-cba4-4bf6-b00a-30cc3359f811)
+
