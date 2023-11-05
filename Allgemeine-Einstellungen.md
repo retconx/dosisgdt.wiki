@@ -12,7 +12,7 @@ Bei gesetztem Häkchen wird der oben angegebene Einrichtungsname auf das PDF-Dok
 In diesem Textfeld kann die Bezeichnung, unter der das von DosisGDT erstellte PDF-Dokument in der Karteikarte gespeichert wird, festgelegt werden. Standardmäßig wird die Bezeichnung "Dosierungsplan" verwendet.
 
 <br />
-><sup>1)</sup> Für die Nutzung dieser Funktion ist eine gültige LANR/Lizenzschlüsselkombination erforderlich, die im Einstellungsmenüpunkt "LANR/Lizenzschlüssel" eingetragen werden kann (siehe auch unter [Kosten](https://github.com/retconx/dosisgdt/wiki/Kosten)).
+> <sup>1)</sup> Für die Nutzung dieser Funktion ist eine gültige LANR/Lizenzschlüsselkombination erforderlich, die im Einstellungsmenüpunkt "LANR/Lizenzschlüssel" eingetragen werden kann (siehe auch unter [Kosten](https://github.com/retconx/dosisgdt/wiki/Kosten)).
  
 # Beispiel
 ![Unbenannt](https://github.com/retconx/dosisgdt/assets/97043467/663ed0c4-f17d-4729-9c50-bb6962c0faa2)
