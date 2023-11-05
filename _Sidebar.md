@@ -19,3 +19,6 @@
 * [Deinstallation](https://github.com/retconx/dosisgdt/wiki/Deinstallation)
 
 * [Kosten](https://github.com/retconx/dosisgdt/wiki/Kosten)
+
+* [PVS-spezifische GDT-Einstellungen](https://github.com/retconx/dosisgdt/wiki/Spezifische-GDT-Einstellungen)
+    * [T2med](https://github.com/retconx/dosisgdt/wiki/GDT-Einstellungen-für-T2med)
