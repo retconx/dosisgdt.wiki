@@ -17,3 +17,5 @@
 * [Update](https://github.com/retconx/dosisgdt/wiki/Update)
 
 * [Deinstallation](https://github.com/retconx/dosisgdt/wiki/Deinstallation)
+
+* [Kosten](https://github.com/retconx/dosisgdt/wiki/Kosten)
