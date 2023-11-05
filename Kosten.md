@@ -1,4 +1,4 @@
 Eine Basisversion von DosisGDT kann kostenlos genutzt werden.
 <br />Zur Nutzung der vollen Funktionalität ist ein Lizenzschlüssel nötig (siehe unter [Anwendung](https://github.com/retconx/dosisgdt/wiki/Anwendung)), der in Kombination mit Ihrer lebenslangen Arztnummer (LANR) gültig ist und für 50 € erworben werden kann.
-<br />Senden Sie mir hierfür bitte Ihren Namen, Ihre Anschrift (Rechnungsanschrift), Ihre LANR sowie möglichst auch das verwendete Praxisverwaltungssystem per E-Mail unter [info@gdttools.de](mailto:info@gdttools.de?subject=Lizenzschl%C3%BCssel%20f%C3%BCr%20DosisGDT) zu. Sie erhalten anschließend eine Rechnung, nach deren Begleich Sie den Lizenzschlüssel ebenfalls per E-Mail erhalten.
+<br />Senden Sie mir hierfür bitte Ihren Namen, Ihre Anschrift (Rechnungsanschrift), Ihre LANR sowie möglichst auch das verwendete Praxisverwaltungssystem per E-Mail unter [info@gdttools.de](mailto:info@gdttools.de?subject=Lizenzschl%C3%BCssel%20f%C3%BCr%20DosisGDT) zu. Anschließend erhalten Sie eine Rechnung, nach deren Begleich ich Ihnen den Lizenzschlüssel per E-Mail zusenden werde.
 <br /><br />[Dr. med. Fabian Treusch](https://www.arztpraxistreusch.de)
