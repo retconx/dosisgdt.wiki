@@ -2,7 +2,7 @@
 ## Windows
 Demnächst verfügbar
 ## MacOS
-Demnächst verfügbar
+https://github.com/retconx/dosisgdt/releases/download/1.0.0/DosisGDT.app.zip
 ## Linux
 Demnächst verfügbar
 
