@@ -12,7 +12,7 @@ Bei gesetztem Häkchen wird der oben angegebene Einrichtungsname auf das PDF-Dok
 In diesem Textfeld kann die Bezeichnung, unter der das von DosisGDT erstellte PDF-Dokument in der Karteikarte gespeichert wird, festgelegt werden. Standardmäßig wird die Bezeichnung "Dosierungsplan" verwendet.
 
 <br />&#x0020;
-> <sup>1)</sup> Für die Nutzung dieser Funktion ist eine gültige LANR/Lizenzschlüsselkombination erforderlich, die im Einstellungsmenüpunkt "LANR/Lizenzschlüssel" eingetragen werden kann. Der Lizenzschlüssel kann per E-Mail unter [info@gdttools.de](mailto:info@gdttools.de?subject=Lizenzschl%C3%BCssel%20f%C3%BCr%20DosisGDT) angefordert werden. Bitte geben Sie in dieser E-Mail Ihre lebenslange Arztnummer (LANR) an, gerne auch Ihre Praxisadresse und das verwendete Praxisverwaltungssystem.
+> <sup>1)</sup> Für die Nutzung dieser Funktion ist eine gültige LANR/Lizenzschlüsselkombination erforderlich, die im Einstellungsmenüpunkt "LANR/Lizenzschlüssel" eingetragen werden kann (siehe auch unter [Kosten]
  
 # Beispiel
 ![Unbenannt](https://github.com/retconx/dosisgdt/assets/97043467/663ed0c4-f17d-4729-9c50-bb6962c0faa2)
