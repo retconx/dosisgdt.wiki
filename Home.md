@@ -6,5 +6,6 @@ DosisGDT ist eine eigenständig plattformunabhängig lauffähige Software zur Er
 <img width="1160" alt="Bildschirmfoto 2023-11-04 um 17 02 16" src="https://github.com/retconx/dosisgdt/assets/97043467/0025d9c6-8b39-46d7-9cd3-4805af88c2dd">
 <br />_Automatisch erzeugte PDF-Datei_:
 <br />
-<img width="668" alt="dosierungsplan_temp" src="https://github.com/retconx/dosisgdt/assets/97043467/4dba263f-4755-497d-ae91-ef1784596e95">
+![dosierungsplan_temp](https://github.com/retconx/dosisgdt/assets/97043467/483140da-29e2-4a28-ad2f-a17a2570da08)
+
 
