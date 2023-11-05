@@ -1,3 +1,3 @@
 Selbst als Hausarzt tätig, stelle ich eine Basisversion von DosisGDT meinen KollegInnen kostenlos mit der Idee zur Verfügung, dem zunehmend zeitintensiven bürokratischen Aufwand im Praxisalltag zum Wohle unserer PatientInnen etwas zu begegnen.
-<br /><br />Zur Nutzung der vollen Funktionalität ist ein Lizenzschlüssel nötig (siehe unter 
+<br /><br />Zur Nutzung der vollen Funktionalität ist ein Lizenzschlüssel nötig (siehe unter [Anwendung](https://github.com/retconx/dosisgdt/wiki/Anwendung)).
 <br /><br />[Dr. med. Fabian Treusch](https://www.arztpraxistreusch.de)
