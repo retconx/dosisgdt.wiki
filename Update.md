@@ -3,7 +3,6 @@ Bei jedem Start prüft DosisGDT, ob auf Github eine neuere Version verfügbar is
 1. Download der aktuellen entsprechenden [zip-Datei](https://github.com/retconx/dosisgdt/releases)
 2. Entpacken der zip-Datei in das bereits bestehende Programmverzeichnis mit anschließender Bestätigung der Frage nach Ersetzen/Überschreiben
 
-**Hinweis: Ab Version 3.10.1** müssen sich im Programmverzeichnis nur noch die Datei "dosisgdt.exe" sowie das Verzeichnis "_internal" befinden. Alle anderen Dateien und Verzeichnisse können entfernt werden.
 # Durchführung eines Updates unter MacOS
 1. Download der aktuellen entsprechenden [zip-Datei](https://github.com/retconx/dosisgdt/releases)
 2. Entpacken der zip-Datei (Doppelklick)
