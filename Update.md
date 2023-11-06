@@ -4,8 +4,8 @@ Bei jedem Start prüft DosisGDT, ob auf Github eine neuere Version verfügbar is
 2. Entpacken der zip-Datei in das bereits bestehende Programmverzeichnis mit anschließender Bestätigung der Frage nach Ersetzen/Überschreiben
 
 # Durchführung eines Updates unter MacOS
-1. Download der aktuellen entsprechenden [zip-Datei](https://github.com/retconx/dosisgdt/releases)
-2. Entpacken der zip-Datei (Doppelklick)
+1. Download der aktuellen entsprechenden [app.zip-Datei](https://github.com/retconx/dosisgdt/releases)
+2. Entpacken der app.zip-Datei (Doppelklick)
 3. Kopieren/Verschieben des .app-Bundles in das bereits bestehende Programmverzeichnis mit anschließender Bestätigung der Frage nach Ersetzen/Überschreiben
 
 # Durchführung eines Updates unter Linux
