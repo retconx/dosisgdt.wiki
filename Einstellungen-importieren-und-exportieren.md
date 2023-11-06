@@ -5,3 +5,6 @@ Wählen Sie hier, ob Sie Einstellungen importieren oder exportieren möchten.
 
 # Zu importierende/exportierende Einstellungen
 Wählen Sie hier, welche Einstellungen importiert bzw. exportiert werden sollen.
+
+# Beispiel
+![Unbenannt](https://github.com/retconx/dosisgdt/assets/97043467/7c674189-89ee-47ac-96fc-4962910c2058)
