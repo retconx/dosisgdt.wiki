@@ -4,3 +4,6 @@ Die Formulardaten häufig verwendeter Dosierungspläne können als Vorlagen gesp
 
 # Vorlagen verwalten
 Über "Vorlagen verwalten im Menü "Vorlagen" (unterster Menüpunkt) können die im Vorlagen-Verzeichnis befindlichen Vorlagen entfernt, umbenannt oder als Standard gesetzt werden. Eine als Standard gesetzte Vorlage wird beim Programmstart automatisch geladen.
+
+# Beispiel
+![screenshotVorlagen](https://github.com/retconx/dosisgdt/assets/97043467/5715801f-cb6d-4b70-b0cb-6b6799beecd6)
