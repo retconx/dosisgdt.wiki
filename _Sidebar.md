@@ -12,7 +12,7 @@
 
 * [Anwendung](https://github.com/retconx/dosisgdt/wiki/Anwendung)
 
-* [Dosierungsplan-Vorlagen](https://github.com/retconx/dosisgdt/wiki/Dosierungsplan-Vorlagen)
+* [Dosierungsplan-Vorlagen](https://github.com/retconx/dosisgdt/wiki/Dosierungsplan%E2%80%90Vorlagen)
 
 * [Technische Details](https://github.com/retconx/dosisgdt/wiki/Technische-Details)
 
