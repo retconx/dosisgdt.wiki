@@ -1,1 +1,1 @@
-Die Formulardaten häufig verwendeter Dosierungspläne können als Vorlagen gespeichert werden. Hierzu sollte zuvor in den Allgemeinen Einstellungen  ein Vorlagen-Verzeichnis definiert werden
+Die Formulardaten häufig verwendeter Dosierungspläne können als Vorlagen gespeichert werden. Hierzu sollte zuvor in den Allgemeinen Einstellungen  ein Vorlagen-Verzeichnis definiert werden (siehe [Allgemeine Einstellungen](https://github.com/retconx/dosisgdt/wiki/Allgemeine-Einstellungen).
