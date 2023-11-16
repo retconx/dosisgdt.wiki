@@ -14,8 +14,7 @@ In diesem Textfeld kann die Bezeichnung, unter der das von DosisGDT erstellte PD
 # Dosierungsplan-Vorlagen
 ## Vorlagen-Verzeichnis
 Verzeichnis, in dem die Dosierungsplan-Vorlagen gespeichert werden. Bei Verwendung von DosisGDT auf mehreren PCs innerhalb eines Netzwerkes empfiehlt sich die Auswahl einer Netzwerkfreigabe, so dass von allen PCs auf die Vorlagen zugegriffen werden kann.
-Wichtiger Hinweis: Das Vorlagen-Verzeichnis muss sich vom Programmverzeichnis unterscheiden und darf sich nicht innerhalb des Programmverzeichnisses befinden.
-Bei jedem Programmstart wird das Verzeichnis nach Vorlagendateien (*.dgv) durchsucht, die dann im Menü "Vorlagen" erscheinen.
+Wichtiger Hinweis: Das Vorlagen-Verzeichnis muss sich vom Programmverzeichnis unterscheiden und darf sich nicht innerhalb des Programmverzeichnisses befinden. Bei jedem Programmstart wird das Verzeichnis nach Vorlagendateien (*.dgv) durchsucht, die dann im Menü "Vorlagen" erscheinen.
 
 > <sup>1)</sup> Für die Nutzung dieser Funktion ist eine gültige LANR/Lizenzschlüsselkombination erforderlich, die im Einstellungsmenüpunkt "LANR/Lizenzschlüssel" eingetragen werden kann (siehe auch unter [Kosten](https://github.com/retconx/dosisgdt/wiki/Kosten)).
  
