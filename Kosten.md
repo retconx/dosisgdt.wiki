@@ -1,5 +1,5 @@
 # Quellcode
-Der auf Github zur Verfügung gestellte Quellcode von DosisGDT kann kostenlos genutzt werden.
+Durch Download und Ausführung des Quellcodes kann DosisGDT vollständig kostenlos genutzt werden.
 
 # Release-Versionen
 Eine Basisversion von DosisGDT kann kostenlos genutzt werden (z. B. zu Testzwecken oder zur Überprüfung der Lauffähigkeit auf Ihrem System).
