@@ -8,7 +8,7 @@
 
 * [GDT-Einstellungen](https://github.com/retconx/dosisgdt/wiki/GDT-Einstellungen)
 
-* [LANR/Lizenzschlüssel](https://github.com/retconx/dosisgdt/wiki/GDT-Einstellungen)
+* [LANR/Lizenzschlüssel](https://github.com/retconx/dosisgdt/wiki/LANR-Lizenzschlüssel)
 
 * [Einstellungen importieren und exportieren](https://github.com/retconx/dosisgdt/wiki/Einstellungen-importieren-und-exportieren)
 
