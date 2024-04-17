@@ -1,3 +1,7 @@
+**Wichtige Hinweise:**
+* Für die Richtigkeit der Dosis-Berechnungen durch DosisGDT sowie für daraus abgeleitete medizinische, diagnostische oder therapeutische Konsequenzen und eventuell dadurch verursachte gesundheitliche oder finanzielle Schäden wird keine Haftung übernommen.
+* DosisGDT läuft innerhalb seines Programmverzeichnisses, führt also nicht zu Veränderungen im Betriebssystem (kein Installationsprozess nötig). Dennoch wird keine Haftung für technische oder finanzielle Schäden übernommen, die durch möglicherweise unsachgemäße Nutzung entstehen sollten.
+
 # 1. Release-Download:
 ## Windows
 https://github.com/retconx/dosisgdt/releases/download/v1.1.9/DosisGDT.zip
