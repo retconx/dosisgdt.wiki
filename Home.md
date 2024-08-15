@@ -12,6 +12,8 @@ https://github.com/retconx/dosisgdt/assets/97043467/243435da-c71f-4385-b25e-2152
 
 <br />_Screenshot Eingabeformular (MacOS)_:
 <img width="1160" alt="Bildschirmfoto 2023-11-16 um 08 02 30" src="https://github.com/retconx/dosisgdt/assets/97043467/e45f9cef-7def-40b8-a5ad-99d7f00fb199">
+![screenshotDosisGdtMacOs](https://github.com/user-attachments/assets/25698b69-4d2e-4523-9556-f4a2c9864d38)
+
 <br />_Automatisch erzeugte PDF-Datei_:
 <br />
 ![dosierungsplan_temp](https://github.com/retconx/dosisgdt/assets/97043467/88132ca3-069b-4df4-a963-ce2644f6345f)
