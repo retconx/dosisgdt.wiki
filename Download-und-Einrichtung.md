@@ -4,11 +4,11 @@
 
 # 1. Release-Download:
 ## Windows
-https://github.com/retconx/dosisgdt/releases/download/v1.3.0/DosisGDT.zip
+https://github.com/retconx/dosisgdt/releases/download/v1.3.1/DosisGDT.zip
 ## MacOS
-https://github.com/retconx/dosisgdt/releases/download/v1.3.0/DosisGDT.app.zip
+https://github.com/retconx/dosisgdt/releases/download/v1.3.1/DosisGDT.app.zip
 ## Linux
-https://github.com/retconx/dosisgdt/releases/download/v1.3.0/DosisGDT.tar.xz
+https://github.com/retconx/dosisgdt/releases/download/v1.3.1/DosisGDT.tar.xz
 
 # 2. zip-Dateien entpacken
 ## Windows
