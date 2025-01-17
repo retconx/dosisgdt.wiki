@@ -8,9 +8,9 @@ https://github.com/retconx/dosisgdt/releases/download/v1.3.4/DosisGDT.zip
 ## MacOS
 https://github.com/retconx/dosisgdt/releases/download/v1.3.4/DosisGDT.app.zip
 ## Linux
-https://github.com/retconx/dosisgdt/releases/download/v1.3.4/DosisGDT_ARM64.tar
+https://github.com/retconx/dosisgdt/releases/download/v1.3.4/DosisGDT_ARM64.tar.gz
 
-https://github.com/retconx/dosisgdt/releases/download/v1.3.4/DosisGDT_x86_64.tar
+https://github.com/retconx/dosisgdt/releases/download/v1.3.4/DosisGDT_x86_64.tar.gz
 
 # 2. zip-Dateien entpacken
 ## Windows
@@ -23,7 +23,7 @@ app.zip-Datei zum Entpacken doppelt anklicken. Das .app-Bundle kann in einen bel
 
 ## Linux
 1. Gegebenenfalls Abfrage der Prozessorarchitektur (ARM64 oder x86_64) z. B. mit dem Terminalbefehl "lscpu | grep -ie archit" 
-2. Je nach Prozessorarchitektur DosisGDT_ARM64.tar bzw. DosisGDT_x86_64.tar herunterladen und in einem beliebigen Verzeichnis entpacken.
+2. Je nach Prozessorarchitektur DosisGDT_ARM64.tar.gz bzw. DosisGDT_x86_64.tar.gz herunterladen und in einem beliebigen Verzeichnis entpacken.
 3. Der entpackte Ordner enthält die ausführbare Datei dosisgdt.
 <br/>**Ein Installationsprozess ist nicht erforderlich.**
 
