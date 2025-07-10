@@ -1,5 +1,5 @@
 # Quellcode
-Durch Download und Ausführung des [Quellcodes](https://github.com/retconx/optigdt) kann DosisGDT vollständig kostenlos genutzt werden.
+Durch Download und Ausführung des [Quellcodes](https://github.com/retconx/dosisgdt) kann DosisGDT vollständig kostenlos genutzt werden.
 
 # Release-Versionen
 Bei den Release-Versionen handelt es sich um im jeweiligen Betriebssystem ausführbare Programmdateien /-pakete.
