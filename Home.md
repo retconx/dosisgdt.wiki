@@ -8,7 +8,9 @@ DosisGDT ist eine eigenständig plattformunabhängig lauffähige Software zur Er
 
 <br />Beispielvideo
 
-https://github.com/user-attachments/assets/5f5a3907-1410-433d-9cc8-ed216c2cbd3e
+
+https://github.com/user-attachments/assets/e2573700-2c1d-4c50-9bb3-d0dfbcf987ab
+
 
 <br />_Screenshot Eingabeformular (MacOS)_:
 <img alt="screenshotDosisGdtMacOs" src="https://github.com/user-attachments/assets/93927506-fd73-423f-a9ac-3df42fed33fa" />
