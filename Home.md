@@ -12,7 +12,7 @@ https://github.com/user-attachments/assets/e2573700-2c1d-4c50-9bb3-d0dfbcf987ab
 
 
 <br />_Screenshot Eingabeformular (MacOS)_:
-<img width="1380" height="1140" alt="screenshotDosisGdtMacOs 14 02 44" src="https://github.com/user-attachments/assets/2c3e7339-1509-456b-91a6-c899e6544e27" />
+<img alt="screenshotDosisGdtMacOs" src="https://github.com/user-attachments/assets/2c3e7339-1509-456b-91a6-c899e6544e27" />
 
 <br />_Automatisch erzeugte PDF-Datei_:
 <br />
