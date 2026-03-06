@@ -10,7 +10,7 @@ https://github.com/retconx/dosisgdt/releases/download/v1.5.3/DosisGDT.app.zip
 ## Linux
 https://github.com/retconx/dosisgdt/releases/download/v1.5.3/DosisGDT_ARM64.tar.gz
 
-https://github.com/retconx/dosisgdt/releases/download/v1.5.3/DosisGDT_x86_64.tar.gz (demnächst verfügbar)
+https://github.com/retconx/dosisgdt/releases/download/v1.5.3/DosisGDT_x86_64.tar.gz
 
 # 2. zip-Dateien entpacken
 ## Windows
